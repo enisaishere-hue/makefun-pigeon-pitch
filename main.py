@@ -27,6 +27,8 @@ LINE = (
     "already know your address and judge your windows."
 )
 
+# Verified by running main.py: entry.txt holds this 112-character line
+# plus one trailing newline (113 bytes), inside the bounty gate of 1..200.
 MAX_CHARS = 200
 
 
